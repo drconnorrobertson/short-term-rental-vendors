@@ -5,6 +5,13 @@ from pathlib import Path
 
 def publish(page, intro, crumb, origin, root):
     guides=json.loads((Path(root)/'owner-guides.json').read_text())
+    cleaning_slugs = {
+        'compare-turnover-cleaning-quotes',
+        'cleaner-trial-turnover-scorecard',
+        'rental-cleaner-service-area-pilot',
+        'rental-turnover-laundry-service-comparison',
+    }
+    cleaning_guides = [guide for guide in guides if guide['slug'] in cleaning_slugs]
     dates={}
     for g in guides:
         route='/guides/'+g['slug']+'/'
@@ -14,6 +21,13 @@ def publish(page, intro, crumb, origin, root):
         for s in g['sections']:body+='<section><h2>'+e(s['title'])+'</h2><p>'+e(s['text'])+'</p></section>'
         body+='<section><h2>Prepare the handoff</h2><ul class="list">'+''.join('<li>'+e(x)+'</li>' for x in g['checklist'])+'</ul></section>'
         body+='<section><h2>Source and scope</h2><p><a href="'+e(g['source'],quote=True)+'">'+e(g['sourceLabel'])+'</a>. Source checked '+e(g['modified'])+'. This original operating checklist supports a conversation with the responsible provider; it does not certify a vendor or determine legal, tax, safety or coverage requirements.</p></section>'
+        if g['slug'] in cleaning_slugs:
+            related_links = [
+                '<li><a href="/guides/' + e(other['slug'], quote=True) + '/">' + e(other['title']) + '</a></li>'
+                for other in cleaning_guides if other['slug'] != g['slug']
+            ]
+            related_links.append('<li><a href="/services/cleaning-turnovers/">Browse the cleaning and turnover directory</a></li>')
+            body += '<section><h2>Compare cleaning and turnover options</h2><ul class="list">' + ''.join(related_links) + '</ul></section>'
         body+='<section><h2>Continue your research</h2><p><a href="/guides/">Explore all owner guides</a> · <a href="/vendors/">Research vendor profiles</a> · <a href="/methodology/">Read the evidence standard</a></p><p>A directory profile is a research starting point. Confirm service to your address, qualifications, current availability and relevant rental-property experience directly.</p></section></article>'
         schema={'@context':'https://schema.org','@type':'Article','headline':g['title'],'description':g['description'],'datePublished':g['published'],'dateModified':g['modified'],'mainEntityOfPage':origin+route,'author':{'@type':'Organization','name':'Short Term Rental Vendors editorial'},'citation':[g['source']]}
         page(route,g['title'],body,desc=g['description'],schema=schema);dates[route]=g['modified']
