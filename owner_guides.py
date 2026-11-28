@@ -52,5 +52,11 @@ def publish(page, intro, crumb, origin, root):
     home=Path(root)/'dist'/'index.html'
     text=home.read_text()
     block='<section class="section"><h2>Prepare before choosing a vendor</h2><p>Use practical owner guides to define turnover work, compare service responsibilities and keep clear operating records.</p><p><a class="button" href="/guides/">Explore owner guides</a></p></section>'
+    if cleaning_guides:
+        links = ''.join(
+            '<li><a href="/guides/' + e(guide['slug'], quote=True) + '/">' + e(guide['title']) + '</a></li>'
+            for guide in cleaning_guides
+        )
+        block = block.replace('</section>', '<h3>Plan your cleaning and turnover</h3><ul class="list">' + links + '</ul></section>')
     home.write_text(text.replace('</main>',block+'</main>'))
     return dates
