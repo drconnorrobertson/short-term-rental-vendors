@@ -269,7 +269,14 @@ for s,cs in states.items():
  markets_body+='<a class="state-card" href="/states/'+slug(s)+'/"><span class="tag '+('' if s in core else 'alt')+'">'+('Core state' if s in core else 'Wider directory')+'</span><h3>'+s+'</h3><span class="meta">'+str(len(cs))+' markets · '+str(len(vs))+' profiles</span></a>'
  body=crumb(s)+intro(s+' short-term rental vendors','Browse '+s+' market checklists and published vendor profiles. '+('BNB Accelerator identifies this as one of its core acquisition states.' if s in core else 'This state is broader directory coverage. BNB Accelerator acquisition service is not confirmed here.'))+'<p><a href="'+market_source+'">Source: BNB Accelerator’s published markets</a></p><div class="chips">'+''.join('<a class="chip" href="'+market_path(s,c)+'">'+E(c)+'</a>' for c in cs)+'</div><section class="section"><h2>Published providers in '+s+'</h2>'+vgrid(vs)+'</section>'+featured(s)
  if s=='North Carolina':
-  body+=turnover_guide_links
+  body+=(
+   '<section class="section"><h2>Shortlist a North Carolina rental vendor by property address</h2>'
+   '<p>Start with the market nearest the rental. Send each provider the actual address, access instructions, the time window and photos of the work. Ask them to confirm coverage for that address and specify any travel charge before comparing prices.</p>'
+   '<ul class="list">'
+   '<li><a href="/markets/north-carolina/asheville/">Asheville area</a>: For a property outside town, ask for the arrival window, access requirements and backup coverage if the assigned crew cannot make the drive.</li>'
+   '<li><a href="/markets/north-carolina/wilmington/">Wilmington area</a>: For a property with same-day guest changeovers, ask who confirms completion, how laundry is handed off and who responds to an issue before check-in.</li>'
+   '</ul><p>Record the service area, written scope, minimum charge and backup contact for each quote. Confirm the schedule with a paid trial before relying on a new cleaner for a guest arrival.</p></section>'
+  )+turnover_guide_links
  page('/states/'+slug(s)+'/',s+' short-term rental vendor directory',body,indexed=s in core or bool(vs))
  for c in cs:
   vs=matched(s,c);isactive=c in active and s in core
