@@ -249,6 +249,9 @@ for cat in cats:
  vs=[v for v in V if v['category']==cat]; lending=cat=='Lending'
  body=intro(cat+' for short-term rentals','Compare the evidence, ask focused questions and confirm the service for your property.')
  body+=('<div class="panel"><h2>Financing introductions through BNB Accelerator</h2><p>Discuss the property, intended rental use and borrowing needs with BNB Accelerator. No individual lender is promoted here until the directory receives a confirmed approved partner list.</p><a class="button" href="'+CTA+'">Request a financing introduction</a></div>' if lending else vgrid(vs))+checklist(cat)+featured()
+ if cat=='Cleaning & turnovers':
+  turnover_guide_links="<section class=\"section\"><h2>Plan your turnover cleaning</h2><ul class=\"list\"><li><a href=\"/guides/compare-turnover-cleaning-quotes/\">How to compare vacation-rental turnover cleaning quotes</a></li><li><a href=\"/guides/cleaner-trial-turnover-scorecard/\">Run a paid trial turnover before hiring a vacation-rental cleaner</a></li><li><a href=\"/guides/rental-cleaner-service-area-pilot/\">Confirm a new cleaner can cover a remote rental address</a></li><li><a href=\"/guides/rental-turnover-laundry-service-comparison/\">On-site vs. off-site laundry for vacation-rental turnovers</a></li></ul></section>"
+  body+=turnover_guide_links
  page('/services/'+slug(cat)+'/',cat+' vendor directory',body,indexed=bool(vs) or lending)
 markets_body=intro('Start with the market.','The core footprint comes from BNB Accelerator’s published market page. Other locations are wider directory coverage and do not imply acquisition availability.')+'<div class="state-grid">'
 for s,cs in states.items():
@@ -258,6 +261,8 @@ for s,cs in states.items():
  vs=[v for v in V if v['state']==s]
  markets_body+='<a class="state-card" href="/states/'+slug(s)+'/"><span class="tag '+('' if s in core else 'alt')+'">'+('Core state' if s in core else 'Wider directory')+'</span><h3>'+s+'</h3><span class="meta">'+str(len(cs))+' markets · '+str(len(vs))+' profiles</span></a>'
  body=crumb(s)+intro(s+' short-term rental vendors','Browse '+s+' market checklists and published vendor profiles. '+('BNB Accelerator identifies this as one of its core acquisition states.' if s in core else 'This state is broader directory coverage. BNB Accelerator acquisition service is not confirmed here.'))+'<p><a href="'+market_source+'">Source: BNB Accelerator’s published markets</a></p><div class="chips">'+''.join('<a class="chip" href="'+market_path(s,c)+'">'+E(c)+'</a>' for c in cs)+'</div><section class="section"><h2>Published providers in '+s+'</h2>'+vgrid(vs)+'</section>'+featured(s)
+ if s=='North Carolina':
+  body+=turnover_guide_links
  page('/states/'+slug(s)+'/',s+' short-term rental vendor directory',body,indexed=s in core or bool(vs))
  for c in cs:
   vs=matched(s,c);isactive=c in active and s in core
