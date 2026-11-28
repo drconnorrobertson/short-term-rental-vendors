@@ -1,5 +1,125 @@
 [
   {
+    "slug": "compare-turnover-cleaning-quotes",
+    "title": "How to compare vacation-rental turnover cleaning quotes",
+    "description": "Compare two cleaners using the same turnover scope, laundry load, and exception fees.",
+    "intro": "A low base fee can hide charges that recur whenever the rental turns over.",
+    "sections": [
+      {
+        "title": "Send the same sample stay",
+        "text": "Give each provider bedroom and bath counts, beds used, laundry loads, checkout and check-in times, and what counts as a guest-ready reset."
+      },
+      {
+        "title": "Price the same events",
+        "text": "For a fictional two-bedroom rental, Cleaner A quotes $130 plus $35 for laundry. Cleaner B quotes $150 with laundry included. On four ordinary turns, A totals $660 and B totals $600. Run a second comparison with late departures or an unusually large linen load if they happen regularly."
+      },
+      {
+        "title": "Record exclusions and acceptance",
+        "text": "Write down who pays for supplies, what evidence confirms the reset, and who handles a failed inspection. Ask what would trigger a callback charge and when it can be approved."
+      }
+    ],
+    "checklist": [
+      "Standard sample turnover",
+      "Laundry and recurring extras",
+      "Late-departure price",
+      "Inspection and callback terms"
+    ],
+    "source": "https://www.airbnb.com/resources/hosting-homes/a/simplifying-hosting-during-the-busy-season-610",
+    "sourceLabel": "Airbnb’s background on turnover routines, backup coverage and linens",
+    "published": "2026-11-28",
+    "modified": "2026-11-28"
+  },
+  {
+    "slug": "cleaner-trial-turnover-scorecard",
+    "title": "Run a paid trial turnover before hiring a vacation-rental cleaner",
+    "description": "Use a representative turnover to test scope, arrival timing, and the handoff to your guest-facing team.",
+    "intro": "A trial is most useful when it duplicates a real turnover and gives both sides the same definition of completion.",
+    "sections": [
+      {
+        "title": "Pick a representative window",
+        "text": "Use a property with your usual room and linen load. Provide the same checklist the team will use after hiring and identify the decision-maker for extras."
+      },
+      {
+        "title": "Observe the handoff",
+        "text": "Record time of entry, time the cleaner reported completion, inspection time and any unresolved issues. Track task completion separately from issues requiring maintenance."
+      },
+      {
+        "title": "Debrief the work",
+        "text": "If the cleaner finishes at 2:20 and inspection at 2:45 finds missing linens, record both the completed cleaning and the linen failure. Identify who owned the restock, what corrected it and whether it could recur on a tighter turnover."
+      }
+    ],
+    "checklist": [
+      "Paid trial scope",
+      "Completion timestamps",
+      "Open issues and owners",
+      "Second-trial criteria"
+    ],
+    "source": "https://www.airbnb.com/resources/hosting-homes/a/simplifying-hosting-during-the-busy-season-610",
+    "sourceLabel": "Airbnb’s background on turnover routines, backup coverage and linens",
+    "published": "2026-11-28",
+    "modified": "2026-11-28"
+  },
+  {
+    "slug": "rental-cleaner-service-area-pilot",
+    "title": "Confirm a new cleaner can cover a remote rental address",
+    "description": "Verify site access, travel terms, and dispatch coverage for your exact property before adding bookings to a new cleaner’s calendar.",
+    "intro": "Service areas often refer to cities or ZIP codes. A property with a gate or remote approach may require a separate dispatch confirmation.",
+    "sections": [
+      {
+        "title": "Send the exact property context",
+        "text": "Give the provider the service address through a private channel, expected days, parking notes and normal arrival window. Ask about travel surcharges and holiday exceptions for that location."
+      },
+      {
+        "title": "Test a representative visit",
+        "text": "For a fictional cabin, the provider confirms the ZIP but dispatch estimates 50 minutes to the property after another visit. If scheduling assumes 25 minutes, adjust the calendar or reserve a backup crew before announcing readiness."
+      },
+      {
+        "title": "Store the dispatch decision",
+        "text": "Record the person who confirmed coverage, the dates it applies to and whom to contact if the team cannot make a visit. Keep access details in the agreed secure handoff, separate from general quote records."
+      }
+    ],
+    "checklist": [
+      "Exact address confirmation",
+      "Travel and access terms",
+      "Arrival window",
+      "Backup dispatch contact"
+    ],
+    "source": "https://www.airbnb.com/resources/hosting-homes/a/simplifying-hosting-during-the-busy-season-610",
+    "sourceLabel": "Airbnb’s background on turnover routines, backup coverage and linens",
+    "published": "2026-11-28",
+    "modified": "2026-11-28"
+  },
+  {
+    "slug": "rental-turnover-laundry-service-comparison",
+    "title": "On-site vs. off-site laundry for vacation-rental turnovers",
+    "description": "Compare laundry turnaround, linen stock and handoff ownership before assigning laundry to a cleaner or separate provider.",
+    "intro": "Laundry decisions change the number of sets you need and the work that must fit between bookings.",
+    "sections": [
+      {
+        "title": "Measure the work passing through the window",
+        "text": "Record loads per full turnover and how long they take, including collection, folding, inspection and putting clean linens away. Ask whether laundry is included in the cleaner’s quote or billed separately."
+      },
+      {
+        "title": "Compare the same turnaround",
+        "text": "A fictional host needs three sets for Friday’s reset. The off-site provider collects Friday and returns Saturday. Friday’s crew needs three clean sets on site already. A second unit with a Saturday morning turn would need its own confirmed stock while the pickup is out."
+      },
+      {
+        "title": "Assign exception handling",
+        "text": "Agree who counts bags at pickup and return, marks damaged items, and replenishes missing sets before the next turn. Test the expected pickup and delivery timing before relying on the off-site route."
+      }
+    ],
+    "checklist": [
+      "Loads per turnover",
+      "Clean sets on hand",
+      "Pickup and return windows",
+      "Missing-linen contact"
+    ],
+    "source": "https://www.airbnb.com/resources/hosting-homes/a/simplifying-hosting-during-the-busy-season-610",
+    "sourceLabel": "Airbnb’s background on turnover routines, backup coverage and linens",
+    "published": "2026-11-28",
+    "modified": "2026-11-28"
+  },
+  {
     "slug": "turnover-cleaning-scope-matrix",
     "title": "Build a room-by-room turnover-cleaning scope",
     "description": "Turn a rental turnover request into a room-by-room assignment with exclusions, reset tasks and acceptance records.",
