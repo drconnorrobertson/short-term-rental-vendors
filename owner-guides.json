@@ -16,6 +16,10 @@
       {
         "title": "Record exclusions and acceptance",
         "text": "Write down who pays for supplies, what evidence confirms the reset, and who handles a failed inspection. Ask what would trigger a callback charge and when it can be approved."
+      },
+      {
+        "title": "Model a late checkout separately",
+        "text": "Suppose four standard turns cost $660 with Cleaner A and $600 with Cleaner B. If one late checkout adds $15 to A and $90 to B, the totals become $675 and $690. Confirm when the charge applies. Compare ordinary and late turns separately before selecting a provider."
       }
     ],
     "checklist": [
@@ -46,6 +50,10 @@
       {
         "title": "Debrief the work",
         "text": "If the cleaner finishes at 2:20 and inspection at 2:45 finds missing linens, record both the completed cleaning and the linen failure. Identify who owned the restock, what corrected it and whether it could recur on a tighter turnover."
+      },
+      {
+        "title": "Test how a missed item is corrected",
+        "text": "During a fictional trial, the cleaner reports the home ready at 2 p.m., but the owner notices a missing towel set. Record when the issue was reported, who supplied the towels, and when the guest-ready status was confirmed. Review both the original check and the recovery time."
       }
     ],
     "checklist": [
@@ -76,6 +84,10 @@
       {
         "title": "Store the dispatch decision",
         "text": "Record the person who confirmed coverage, the dates it applies to and whom to contact if the team cannot make a visit. Keep access details in the agreed secure handoff, separate from general quote records."
+      },
+      {
+        "title": "Check the second property before extending coverage",
+        "text": "Suppose a provider serves the first rental but requires a wider arrival window for a second home across town. Test a real turnover at the second address and log the arrival and completion times. Keep the property pending until its check-in window and backup contact are confirmed."
       }
     ],
     "checklist": [
@@ -106,6 +118,10 @@
       {
         "title": "Assign exception handling",
         "text": "Agree who counts bags at pickup and return, marks damaged items, and replenishes missing sets before the next turn. Test the expected pickup and delivery timing before relying on the off-site route."
+      },
+      {
+        "title": "Run a missing-linen scenario",
+        "text": "Assume a laundry pickup returns nine of ten bagged sets before check-in. Check the order count, the replacement stock on hand, and who can deliver the missing set. Compare how each service would resolve that shortfall when no same-day pickup is available."
       }
     ],
     "checklist": [
