@@ -136,6 +136,64 @@
     "modified": "2026-11-28"
   },
   {
+    "slug": "multi-property-cleaner-route-conflict",
+    "title": "How to spot a cleaning route conflict across rental properties",
+    "description": "Compare travel, turnover duration and check-in deadlines before assigning one crew to several rentals.",
+    "intro": "Test the order of stops with the person who will dispatch the crew. Put travel and inspection on the schedule alongside cleaning.",
+    "sections": [
+      {
+        "title": "List the constraints for each stop",
+        "text": "Record earliest entry, latest completion, base turnover duration and travel from the preceding stop. Flag shared gear, parking or laundry dependencies that keep two stops from running independently."
+      },
+      {
+        "title": "Test the order before assigning the crew",
+        "text": "Property A needs two hours after 10 a.m. Property B needs 90 minutes and must finish by 2 p.m. A-to-B travel is 35 minutes. Starting at A puts B’s finish at 2:05 p.m., even before inspection. If B opens at 10:30 a.m. and A can finish at 3 p.m., reversing the order gives A a 2:35 p.m. finish with 25 minutes to spare."
+      },
+      {
+        "title": "Price the fallback before the busy day",
+        "text": "Ask what it costs to split the route and when dispatch can make the change. If the reversed order leaves too little room for inspection or a delayed checkout, assign separate coverage before the schedule is confirmed."
+      }
+    ],
+    "checklist": [
+      "Earliest entry and latest finish for every property",
+      "Travel, inspection and delay allowance",
+      "Backup crew availability and dispatch cutoff"
+    ],
+    "source": "https://www.airbnb.com/resources/hosting-homes/a/simplifying-hosting-during-the-busy-season-610",
+    "sourceLabel": "Airbnb’s overview of cleaning routines and backup coverage for quick turnovers",
+    "published": "2026-11-28",
+    "modified": "2026-11-28"
+  },
+  {
+    "slug": "same-day-rental-turnover-time-budget",
+    "title": "How to budget time for a same-day rental turnover",
+    "description": "Work backward from check-in to find the latest safe start for cleaning, inspection and handoff.",
+    "intro": "Make the schedule from the actual departure and arrival deadlines. Give each task an owner and reserve time to fix an inspection exception.",
+    "sections": [
+      {
+        "title": "Work backward from guest arrival",
+        "text": "Start with the promised check-in time. Subtract the time needed to inspect, fix exceptions and release entry instructions. Give the cleaner the resulting finish time before accepting the schedule."
+      },
+      {
+        "title": "Run the numbers on a four-hour window",
+        "text": "Checkout is at 11 a.m. and check-in is at 3 p.m. A 150-minute clean, 20-minute inspection and 30-minute correction allowance leave 40 minutes for access delays. At 11:41 a.m., the team needs to act on its contingency plan if entry is still unavailable."
+      },
+      {
+        "title": "Agree who can change the schedule",
+        "text": "Name the person who can activate a backup cleaner or contact the arriving guest. Ask the cleaner to report actual entry and expected finish times so someone can act before the inspection window disappears."
+      }
+    ],
+    "checklist": [
+      "Promised check-in and cleaner finish times",
+      "Latest entry time with a correction allowance",
+      "Escalation owner and backup staffing decision"
+    ],
+    "source": "https://www.airbnb.com/resources/hosting-homes/a/simplifying-hosting-during-the-busy-season-610",
+    "sourceLabel": "Airbnb’s overview of cleaning routines and backup coverage for quick turnovers",
+    "published": "2026-11-28",
+    "modified": "2026-11-28"
+  },
+  {
     "slug": "turnover-cleaning-scope-matrix",
     "title": "Build a room-by-room turnover-cleaning scope",
     "description": "Turn a rental turnover request into a room-by-room assignment with exclusions, reset tasks and acceptance records.",
