@@ -10,6 +10,8 @@ def publish(page, intro, crumb, origin, root):
         'cleaner-trial-turnover-scorecard',
         'rental-cleaner-service-area-pilot',
         'rental-turnover-laundry-service-comparison',
+        'same-day-rental-turnover-time-budget',
+        'multi-property-cleaner-route-conflict',
     }
     cleaning_guides = [guide for guide in guides if guide['slug'] in cleaning_slugs]
     dates={}
