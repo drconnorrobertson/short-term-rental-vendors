@@ -61,4 +61,5 @@ def publish(page, intro, crumb, origin, root):
         )
         block = block.replace('</section>', '<h3>Plan your cleaning and turnover</h3><ul class="list">' + links + '</ul></section>')
     home.write_text(text.replace('</main>',block+'</main>'))
+    dates['/'] = '2026-11-28'
     return dates
